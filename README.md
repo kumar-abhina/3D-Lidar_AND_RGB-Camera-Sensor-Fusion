@@ -9,4 +9,6 @@ bash ./run.sh
 
 
 
-![output](https://github.com/thakkar-nit/Lidar_SemSeg_Fusion/blob/master/final_output.gif )
+![Lidar points and semantic segmentation in RViz](docs/output.gif)
+
+Full-size recording (90 MB): [Lidar_SemSeg_Fusion](https://github.com/thakkar-nit/Lidar_SemSeg_Fusion/blob/master/final_output.gif)
